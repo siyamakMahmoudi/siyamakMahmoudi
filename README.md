@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there 👋 I'm Siyamak Mahmoudi
 
-<!--
-**siyamakMahmoudi/siyamakMahmoudi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | C# | .NET | SQL Server
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software developer interested in building practical software solutions, business applications, and intelligent systems.
+
+### 🚀 Technologies & Tools
+
+- C#
+- .NET
+- Windows Forms
+- SQL Server
+- LINQ
+- Git & GitHub
+
+### 💻 What I'm Working On
+
+- Business and accounting software development
+- Database design and optimization
+- Exploring Artificial Intelligence and AI Agents
+- Learning modern software development practices
+
+### 🎯 My Goals
+
+To build reliable, scalable, and useful software applications while continuously improving my development skills.
+
+### 📫 Connect With Me
+
+- GitHub: [@siyamakMahmoudi](https://github.com/siyamakMahmoudi)
+
+---
+
+⭐ Thanks for visiting my profile!
