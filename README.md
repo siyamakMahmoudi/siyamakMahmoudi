@@ -6,14 +6,20 @@ Welcome to my GitHub profile!
 
 I'm a software developer interested in building practical software solutions, business applications, and intelligent systems.
 
-### 🚀 Technologies & Tools
+### 🛠️ Technologies & Tools
 
-- C#
-- .NET
-- Windows Forms
-- SQL Server
-- LINQ
-- Git & GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,sqlserver,git,github" />
+</p>
+
+### 💻 Development Areas
+
+- Desktop Application Development
+- Business & Accounting Software
+- Database Design & Management
+- SQL Server & LINQ
+- Software Architecture
+- Exploring AI & Intelligent Agents
 
 ### 💻 What I'm Working On
 
